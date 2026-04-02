@@ -1,0 +1,210 @@
+
+
+* {
+    box-sizing: border-box;
+}
+
+/*AI assisted*/
+body {
+    font-family: 'Share Tech Mono', monospace;
+    padding: 0 15px;
+    color: #c8c8c8; 
+
+    background-color: #0a0a0a; 
+    background-image:
+        repeating-linear-gradient(
+            0deg,
+            transparent,
+            transparent 2px,
+            rgba(0, 0, 0, 0.4) 3px
+        ),
+        radial-gradient(
+            ellipse 120% 80% at 50% 40%,
+            #1a1a1a 0%,
+            #0d0d0d 50%,
+            #000000 100%
+        ),
+        repeating-linear-gradient(
+            90deg,
+            transparent,
+            transparent 59px,
+            rgba(255, 255, 255, 0.012) 60px
+        ),
+        repeating-linear-gradient(
+            0deg,
+            transparent,
+            transparent 59px,
+            rgba(255, 255, 255, 0.012) 60px
+        );
+    background-attachment: fixed;
+    min-height: 100vh;
+}
+
+
+.container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 2rem 1rem;
+}
+
+
+
+.navbar {
+    background-color: #0c0c0c;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 15px;
+    border-bottom: 2px solid #b30000;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.6);
+    
+}
+
+
+.nav-link {
+    color: #c8c8c8;
+    text-decoration: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+    /*AI assisted*/
+    border: 1px solid transparent;
+    font-size: 13px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    transition: all 0.2s ease;  
+}
+
+.nav-link:hover {
+    background-color: rgba(179, 0, 0, 0.2);
+    color: white;
+    border: 1px solid #b30000;
+
+}
+
+
+.logo {
+    max-width: 20%;
+    height: 60px;
+}
+
+.index-img {
+    width: 200px;
+    height: auto;
+}
+
+
+.flex-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.btn {
+    display: block;
+    width: 20%;
+    margin-top: 20px;
+    padding: 10px;
+    font-size: 16px;
+    color: white;
+    background-color: #b30000;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-decoration: none;
+    text-align: center;
+}
+
+.btn:hover {
+    background-color: #3b1a1d;
+}
+
+
+/*AI assisted*/
+.page-header {
+    background-color: #0c0c0c;
+    color: #c8c8c8;
+    margin-top: 0;
+    padding: 20px 15px;
+    border-radius: 0;
+    border-bottom: 2px solid #b30000;
+    border-color: #b30000;
+    filter: grayscale(0%) contrast(1.15) brightness(1.05);
+    box-shadow: 0 0 20px rgba(179, 0, 0, 0.3);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+.documentation-section {
+    font-family: 'Courier Prime', monospace;
+
+}
+.documentation-section p {
+    border-left: 2px solid #b30000;
+    padding-left: 12px;
+    margin-bottom: 16px;
+}
+
+.center-img {
+    display: block;
+    margin: 15px auto;
+    width: 50%;
+    
+}
+
+
+/*AI assisted*/
+.index-img {
+    border: 1px solid #2a2a2a;
+    border-color: #b30000;
+    filter: grayscale(0%) contrast(1.15) brightness(1.05);
+    box-shadow: 0 0 20px rgba(179, 0, 0, 0.3);
+}
+
+.index-img:hover {
+     transform: scale(1.08);
+}
+
+.index-page-title{
+    text-align: center;
+}
+
+.index-page-subtitle{
+    text-align: center;
+}
+
+hr {
+    margin: 25px 0;
+    border: none;
+    border-top: 1px solid #2a2a2a;
+}
+
+
+
+/*AI assisted*/
+.redacted {
+    background-color: #c8c8c8;
+    color: #c8c8c8;
+    user-select: none;
+    padding: 0 6px;
+    border-radius: 2px;
+    cursor: not-allowed;
+}
+
+h1, h2, h3 {
+    color: #e8e8e8;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding-bottom: 8px;
+}
+
+/*AI assisted*/
+@media (max-width: 600px) {
+    .flex-row {
+        flex-direction: column;
+    }
+    .index-img {
+        width: 100%;
+    }
+}
